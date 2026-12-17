@@ -1,9 +1,13 @@
 # Odin Recipes
 
-A simple recipe website built as part of The Odin Project foundation curriculum
+A recipe website built as part of The Odin Project Foundations course
 
-## What I  Practiced
-- HTML document structure ('<!DOCTYPE html>', '<head>', '<body>')
-- Headings, paragraphs,ordered/unordered lists, and images
-- Relative links between pages and folders
-- Basic Git workflow and file management
+## Recipes Included
+- **Carrot Rings Jollof** ('recipes/carrot-rings-jollof.html') - includes a description, ingredient list, and step-by-step instructions
+
+## What I Practice
+-HTML document structure ('<!DOCTYPE html>', '<head>', '<body>')
+-Headings, paragraph, ordered/unordered lists, and images
+-Relative links between pages and folders
+-External CSS styling ('color', 'background-color'. and typography)
+-Basic Git workflow and file management
